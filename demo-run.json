@@ -1,0 +1,64 @@
+{
+  "success": true,
+  "failure": null,
+  "phase_history": [
+    {
+      "phase": "pregrasp",
+      "time_s": 0.0
+    },
+    {
+      "phase": "approaching",
+      "time_s": 4.004999999999672
+    },
+    {
+      "phase": "gripping",
+      "time_s": 8.005000000001003
+    },
+    {
+      "phase": "loading",
+      "time_s": 12.12499999999872
+    },
+    {
+      "phase": "lifting",
+      "time_s": 13.129999999998162
+    },
+    {
+      "phase": "holding",
+      "time_s": 15.134999999997051
+    },
+    {
+      "phase": "lowering",
+      "time_s": 17.13499999999796
+    },
+    {
+      "phase": "support_search",
+      "time_s": 19.130000000000397
+    },
+    {
+      "phase": "settling",
+      "time_s": 21.845000000003715
+    },
+    {
+      "phase": "placed",
+      "time_s": 21.9950000000039
+    },
+    {
+      "phase": "releasing",
+      "time_s": 22.8150000000049
+    },
+    {
+      "phase": "done",
+      "time_s": 25.815000000008567
+    }
+  ],
+  "peak_height_m": 0.10399625908887922,
+  "transport_max_tilt_deg": 3.26429080085388,
+  "final_tilt_deg": 0.08234088906516514,
+  "recording_wall_s": 77.64961206298904,
+  "simulation_duration_s": 25.820000000008573,
+  "video_duration_s": 25.866666666666667,
+  "fps": 30,
+  "date": "2026-12-04",
+  "config": "config/tasks/free_object/ns401_observed_loads.yaml",
+  "playback": "1x simulation time; offline rendered from recorded states, not wall-clock computation"
+}
